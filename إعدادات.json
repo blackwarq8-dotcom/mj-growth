@@ -1,0 +1,10 @@
+{
+  "max_items": 50,
+  "max_usd_per_task": 0.5,
+  "signals": [
+    {"label": "اهتمام بالذكاء الاصطناعي", "points": 20, "words": ["الذكاء الاصطناعي", "ذكاء اصطناعي", "artificial intelligence", "generative ai", "#ai", "chatgpt"]},
+    {"label": "رغبة بالتعلم", "points": 35, "words": ["ابي اتعلم", "ابغى اتعلم", "اريد تعلم", "كيف اتعلم", "دورة", "للمبتدئين", "learn ai", "ai course", "beginner"]},
+    {"label": "إنتاج متقدم", "points": 25, "words": ["فيديو بالذكاء", "صور بالذكاء", "ai video", "ai image", "صناعة محتوى", "تصميم اعلانات"]},
+    {"label": "إشارة إلى الكويت", "points": 5, "words": ["الكويت", "kuwait"]}
+  ]
+}
